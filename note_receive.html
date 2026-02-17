@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NuriFootball</title>
+
+        <meta name="title" content="NuriFootball">
+        <meta name="description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta name="keywords" content="누리풋볼, NRFB, NuriFootball">
+    
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://nurifootball.io">
+        <meta property="og:title" content="NuriFootball">
+        <meta property="og:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="og:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="og:image" content="./assets/img/common/sns_logo.png">
+    
+        <meta property="twitter:url" content="https://nurifootball.io">
+        <meta property="twitter:title" content="NuriFootball">
+        <meta property="twitter:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="twitter:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="twitter:image" content="./assets/img/common/sns_logo.png">
+        
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link href="./assets/icon/favicon.ico" rel="shortcut icon" type="image/x-icon">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    </head>
+    <body>
+        <section class="loading_box">
+            <div>
+                <span></span>
+                <p>NURI FOOTBALL</p>
+            </div>
+        </section><!--//loading_box-->
+        
+        <div class="box-wrap">
+            <header></header>
+            
+            <section class="menu-wrap"></section>
+    
+            <main class="box-main">
+                <section class="box-tb">
+                    <article class="box-lr box-1200">
+                        <div class="board_tit">
+                            <h2>NOTE RECEIVE</h2>
+                            <div class="divide3">
+                                <form action="" autocomplete="off" class="search-box">
+                                    <input type="text">
+                                </form>
+                                <a href="./note_send.html">보낸쪽지</a>
+                                <a href="./note_save.html">보관함</a>
+                            </div>
+                        </div><!--//board_tit-->
+                        <div class="board_tot">
+                            <div class="note_all">
+                                <input type="checkbox" id="all">
+                                <label for="all">전체<span>94</span>개</label>
+                            </div>
+                            <ul class="board_crud">
+                                <li><span data-type="n_del">삭제</span></li>
+                                <li><span data-type="n_save">보관</span></li>
+                                <li><span data-type="n_report">신고</span></li>
+                            </ul>
+                        </div><!--//board_tot-->
+                        <ul class="note_list">
+                            <li>
+                                <div>
+                                    <input type="checkbox" id="chk1">
+                                    <label for="chk1"></label>
+                                </div>
+                                <!-- 읽기 전-->
+                                <a href="./note_receive_detail.html" class="on">
+                                    <h3>tekfhdkk123</h3>
+                                    <h4 class="t-ellip">안녕하세요 쪽지 보내드립니다. 이렇게 인사 드리네요</h4>
+                                    <p>일반</p>
+                                    <p>21.12.30</p>
+                                </a>
+                            </li>
+                            <li>
+                                <div>
+                                    <input type="checkbox" id="chk2">
+                                    <label for="chk2"></label>
+                                </div>
+                                <!-- 읽기 후-->
+                                <a href="./note_receive_detail.html" class="off">
+                                    <h3>youuto12</h3>
+                                    <h4 class="t-ellip">하나둘셋FC 클럽 가입 신청을 희망합니다.</h4>
+                                    <p class="c-white">가입신청</p>
+                                    <p>21.12.30</p>
+                                </a>
+                            </li>
+                            <li>
+                                <div>
+                                    <input type="checkbox" id="chk3">
+                                    <label for="chk3"></label>
+                                </div>
+                                <a href="./note_receive_detail.html" class="off">
+                                    <h3>hahah5050</h3>
+                                    <h4 class="t-ellip">축하드립니다. POPFC에서 클럽 가입 승인이 되었습니다.</h4>
+                                    <p class="c-main">가입승인</p>
+                                    <p>21.12.30</p>
+                                </a>
+                            </li>
+                            <li>
+                                <div>
+                                    <input type="checkbox" id="chk4">
+                                    <label for="chk4"></label>
+                                </div>
+                                <a href="./note_receive_detail.html" class="off">
+                                    <h3>qopbnuightriu1232</h3>
+                                    <h4 class="t-ellip">죄송합니다. 우리두리FC에서 클럽 가입 거부를 하셨습니다.</h4>
+                                    <p class="c-red">가입거부</p>
+                                    <p>21.12.30</p>
+                                </a>
+                            </li>
+                        </ul><!--//note_list-->
+
+                        <!-- 받은 쪽지가 없는 경우
+                        <div class="board_none">
+                            <h3>
+                                <span></span>
+                                <p>받은 쪽지가 없습니다.</p>
+                            </h3>
+                            <p>
+                                받은 쪽지가 없습니다.<br>
+                                커뮤니티를 통해 사람들과 소통해 보세요.
+                            </p>
+                        </div> -->
+
+                        <div class="page-box">
+                            <ol>
+                                <li><a href="#" class="icon first"></a></li>
+                                <li><a href="#" class="icon prev"></a></li>
+                                <li><a href="#" class="active">1</a></li>
+                                <li><a href="#">2</a></li>
+                                <li><a href="#">3</a></li>
+                                <li><a href="#">4</a></li>
+                                <li><a href="#">5</a></li>
+                                <li><a href="#" class="icon next"></a></li>
+                                <li><a href="#" class="icon last"></a></li>
+                            </ol>
+                        </div><!--//page-box-->
+                    </article>
+                </section>
+            </main>
+            
+            <footer></footer>
+
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please Wait!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <!-- 쪽지 삭제 -->
+                        <span class="confirm-done nDel_done">Done</span>
+
+                        <!-- 쪽지 보관 -->
+                        <span class="confirm-done nSave_done">Done</span>
+
+                        <!-- 쪽지 신고 -->
+                        <span class="confirm-done nReport_done">Done</span>
+
+                        <span class="confirm-cancel">Cancel</span>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <h3>Please Check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </div>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

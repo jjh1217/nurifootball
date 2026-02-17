@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NuriFootball</title>
+
+        <meta name="title" content="NuriFootball">
+        <meta name="description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta name="keywords" content="누리풋볼, NRFB, NuriFootball">
+    
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://nurifootball.io">
+        <meta property="og:title" content="NuriFootball">
+        <meta property="og:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="og:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="og:image" content="./assets/img/common/sns_logo.png">
+    
+        <meta property="twitter:url" content="https://nurifootball.io">
+        <meta property="twitter:title" content="NuriFootball">
+        <meta property="twitter:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="twitter:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="twitter:image" content="./assets/img/common/sns_logo.png">
+        
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link href="./assets/icon/favicon.ico" rel="shortcut icon" type="image/x-icon">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    </head>
+    <body>
+        <section class="loading_box">
+            <div>
+                <span></span>
+                <p>NURI FOOTBALL</p>
+            </div>
+        </section><!--//loading_box-->
+        
+        <form action="" autocomplete="off" class="box-wrap" onkeypress="return enterBrakey(event)">
+            <header></header>
+            
+            <section class="menu-wrap"></section>
+    
+            <main class="box-main box-center">
+                <section class="box-tb">
+                    <article class="box-lr box-900">
+                        <div class="form-tit">
+                            <h2>CLUB UPDATE</h2>
+                            <p>신규 클럽 등록</p>
+                        </div><!--//form-tit-->
+                        <nav class="form-box">
+                            <div class="form-group">
+                                <p class="form-dable">우리는챔피언FC</p>
+                                <label>클럽명</label>
+                            </div>
+                            <ul class="form-half club">
+                                <li>
+                                    <div class="form-group" data-type="location">
+                                        <input type="text" placeholder="ex) 서울" value="인천">
+                                        <label>지역</label>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="form-divide3">
+                                            <select class="form-select">
+                                                <option value="평일">평일</option>
+                                                <option value="주말"  selected>주말</option>
+                                            </select>
+                                            <span>-</span>
+                                            <select class="form-select">
+                                                <option value="오전">오전</option>
+                                                <option value="오후"  selected>오후</option>
+                                            </select>
+                                        </div>
+                                        <label>시간</label>
+                                    </div>
+                                    <div class="form-group">
+                                        <select class="form-select">
+                                            <option value="밸런스">밸런스</option>
+                                            <option value="공격적"  selected>공격적</option>
+                                            <option value="수비적">수비적</option>
+                                        </select>
+                                        <label>플레이</label>
+                                    </div>
+                                    <div class="form-group" data-type="uniform">
+                                        <ul class="commu_cate">
+                                            <li>
+                                                <input type="checkbox" id="chk1" checked>
+                                                <label for="chk1">있음</label>
+                                            </li>
+                                            <li>
+                                                <input type="checkbox" id="chk2">
+                                                <label for="chk2">없음</label>
+                                            </li>
+                                            <!-- 
+                                                유니폼이 있는 경우 
+                                                유니폼이 없다면 color 에 hide 클래스 추가
+                                            -->
+                                            <li class="color">
+                                                <input type="text" placeholder="ex) 검은색" value="흰색">
+                                            </li>
+                                        </ul>
+                                        <label>유니폼</label>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="form-group" data-type="emblem">
+                                        <ul class="commu_emblemBox">
+                                            <li class="commu_emblem hide">
+                                                <input type="file" id="clubEmblem">
+                                                <label for="clubEmblem">엠블럼 이미지 등록</label>
+                                            </li>
+                                            <li class="commu_emblemImg dis-grid">
+                                                <div>
+                                                    <img src="./assets/img/common/team_symbol3.png" alt="emblem">
+                                                </div>
+                                                <span class="del">삭제</span>
+                                            </li>
+                                        </ul>
+                                        <p class="form-txt c-red">엠블럼이 없는 경우, 관련 이미지를 등록해 주세요.</p>
+                                        <label>엠블럼</label>
+                                    </div>
+                                </li>
+                            </ul><!--//form-half-->
+                            <div class="form-group" data-type="guide">
+                                <input type="text" placeholder="최대 50자 이내" value="DB에 저장된 소개글 값을 가져오면 됩니다.">
+                                <label>소개</label>
+                            </div>
+                            <div class="form-chkBox">
+                                <div class="form-chk" data-type="agree">
+                                    <input type="checkbox" id="agree">
+                                    <label for="agree">클럽 등록관련 약관 동의</label>
+                                </div>
+                                <ul class="club_precautions">
+                                    <li>경기 종료 후 24시간 내 경기결과를 등록해야합니다. 등록하지 않을 시 승점에 반영되지 않을 수 있습니다.</li>
+                                    <li>경기결과 및 팀을 허위로 등록하여, 리그운영에 혼란이 되는 경우 프리미어 리그해서 영구 추방될 수 있습니다.</li>
+                                    <li>프리리그 상품 공급시, 공동 수상클럽이 발생되면 상품의 내용이 클럽수에 따라 분할되어 제공될 수 있습니다.</li>
+                                    <li>경기종료 후 양팀이 정확하게 협의한 결과를 등록해야 하며, 의견 합의가 이뤄지지 않을 시 승점 반영이 안될 수 있습니다.</li>
+                                </ul>
+                            </div>
+                            <div class="commu_btn">
+                                <a href="./mypage_club.html" class="btn btn-light">취소</a>
+                                <button type="button" class="btn confirm-open">수정</button>
+                            </div>
+                        </nav><!--//form-box-->
+                    </article>
+                </section>
+            </main>
+            
+            <footer></footer>
+
+            <section class="error-wrap">
+                <article class="error-box">
+                    <p>에러 발생시 보여주는 에러 메세지</p>
+                </article>
+            </section><!--//error-wrap-->
+
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please Wait!</h3>
+                    <p>입력하신 정보로 클럽이 등록됩니다.<br>클럽을 등록 하시겠습니까?</p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-done">Done</button>
+                        <span class="confirm-cancel">Cancel</span>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <h3>Please Check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

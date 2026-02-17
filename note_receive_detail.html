@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NuriFootball</title>
+
+        <meta name="title" content="NuriFootball">
+        <meta name="description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta name="keywords" content="누리풋볼, NRFB, NuriFootball">
+    
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://nurifootball.io">
+        <meta property="og:title" content="NuriFootball">
+        <meta property="og:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="og:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="og:image" content="./assets/img/common/sns_logo.png">
+    
+        <meta property="twitter:url" content="https://nurifootball.io">
+        <meta property="twitter:title" content="NuriFootball">
+        <meta property="twitter:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="twitter:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="twitter:image" content="./assets/img/common/sns_logo.png">
+        
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link href="./assets/icon/favicon.ico" rel="shortcut icon" type="image/x-icon">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    </head>
+    <body>
+        <section class="loading_box">
+            <div>
+                <span></span>
+                <p>NURI FOOTBALL</p>
+            </div>
+        </section><!--//loading_box-->
+        
+        <div class="box-wrap">
+            <header></header>
+            
+            <section class="menu-wrap"></section>
+    
+            <main class="box-main">
+                <section class="box-tb">
+                    <article class="box-lr box-1200">
+                        <div class="board_dTit">
+                            <h2>RECEIVE</h2>
+                            <ul class="board_crud">
+                                <li><span class="del" data-type="n_del"></span></li>
+                                <li><span class="save" data-type="n_save"></span></li>
+                                <li><span class="report" data-type="n_report"></span></li>
+                            </ul>
+                            <h3>FC콩자반 클럽 가입을 신청합니다.</h3>
+                            <div>
+                                <p>
+                                    <span>유형</span>
+                                    <span class="c-white">가입신청</span>
+                                </p>
+                                <p>
+                                    <span>발신자</span>
+                                    <span>반들반들맥반석</span>
+                                </p>
+                                <p>
+                                    <span>수신일</span>
+                                    <span>2021.12.30 20:59:37</span>
+                                </p>
+                            </div>
+                            <small class="lang-change">본문 번역</small>
+                        </div><!--//board_dTit-->
+                        <div class="board_detail mb-0">
+                            <h3>
+                                안녕하세요.<br>
+                                개똥벌레입니다. 저는 콩자반FC 클럽이 가입을 희망합니다!<br>
+                                누구보다 열심히 잘 뛸 자신있습니다!
+                            </h3>
+
+                            <!-- 해당 쪽지가 클럽 가입 신청인 경우 보여주기 -->
+                            <div class="note_club">
+                                <!-- 선택 -->
+                                <h3>※ 클럽 <span class="c-main">가입 여부</span>를 선택해 주세요.</h3>
+                                <p>
+                                    <button type="button" class="approve">가입 승인</button>
+                                    <button type="button" class="reject">가입 거부</button>
+                                </p>
+
+                                <!-- 
+                                    결과에 따라 맞는 <span> 보여주기
+                                    <span>결과 처리 중 입니다.</span>
+                                    <span class="approve">클럽 가입이 승인 처리 되었습니다.</span>
+                                    <span class="reject">클럽 가입이 거부 처리 되었습니다.</span>
+                                -->
+                            </div>
+
+                            <ul>
+                                <li>
+                                    <a href="./note_receive.html">목록</a>
+                                </li>
+                                <li>
+                                    <a href="./note_write.html">답장쓰기</a>
+                                </li>
+                            </ul>
+                        </div><!--//board_detail-->
+                    </article>
+                </section>
+            </main>
+            
+            <footer></footer>
+
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please Wait!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <!-- 쪽지 삭제 -->
+                        <span class="confirm-done nDel_done">Done</span>
+
+                        <!-- 쪽지 보관 -->
+                        <span class="confirm-done nSave_done">Done</span>
+
+                        <!-- 쪽지 신고 -->
+                        <span class="confirm-done nReport_done">Done</span>
+                        
+                        <!-- 가입 승인 -->
+                        <span class="confirm-done nApprove_done">Done</span>
+
+                        <!-- 가입 거부 -->
+                        <span class="confirm-done nReject_done">Done</span>
+
+                        <span class="confirm-cancel">Cancel</span>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <h3>Please Check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </div>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //클럽 가입 여부
+            $(".note_club button").on("click", function(){
+                if($(this).hasClass("approve")) {
+                    var lang_ko = "신청자의 클럽 가입이 승인 처리됩니다.<br>승인 하시겠습니까?";
+                    var lang_en = "Applicants' club membership will be approved.<br>Do you want to approve it?";
+                    confirmLangLast(lang ,lang_ko, lang_en);
+                    $(".last .confirm-done").hide();
+                    $(".nApprove_done").show();
+                    showLast();
+                } else if($(this).hasClass("reject")) {
+                    var lang_ko = "신청자의 클럽 가입이 거부 처리됩니다.<br>거부 하시겠습니까?";
+                    var lang_en = "Applicants will be denied club membership.<br> Do you want to reject it?";
+                    confirmLangLast(lang ,lang_ko, lang_en);
+                    $(".last .confirm-done").hide();
+                    $(".nReject_done").show();
+                    showLast();
+                }
+                confirmOpen();
+            });
+        });
+    </script>
+</html>

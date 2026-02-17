@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NuriFootball</title>
+
+        <meta name="title" content="NuriFootball">
+        <meta name="description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta name="keywords" content="누리풋볼, NRFB, NuriFootball">
+    
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://nurifootball.io">
+        <meta property="og:title" content="NuriFootball">
+        <meta property="og:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="og:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="og:image" content="./assets/img/common/sns_logo.png">
+    
+        <meta property="twitter:url" content="https://nurifootball.io">
+        <meta property="twitter:title" content="NuriFootball">
+        <meta property="twitter:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="twitter:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="twitter:image" content="./assets/img/common/sns_logo.png">
+        
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link href="./assets/icon/favicon.ico" rel="shortcut icon" type="image/x-icon">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    </head>
+    <body>
+        <section class="loading_box">
+            <div>
+                <span></span>
+                <p>NURI FOOTBALL</p>
+            </div>
+        </section><!--//loading_box-->
+
+        <form action="" autocomplete="off" class="box-wrap" onkeypress="return enterBrakey(event)">
+            <header></header>
+            
+            <section class="menu-wrap"></section>
+
+            <main class="box-main box-center">
+                <section class="box-tb">
+                    <article class="box-lr box-450">
+                        <div class="form-tit">
+                            <h2>Deposit</h2>
+                            <p>This is the type of deposit. <span class="c-main">NRFB</span> <span class="c-white">→ NRFB</span></p>
+                            <!--
+                                BTC → NRFB
+                                <p>This is the type of deposit. <span class="c-btc">BTC</span> <span class="c-white">→ NRFB</span></p>
+
+                                ETH → NRFB
+                                <p>This is the type of deposit. <span class="c-erc">ETH</span> <span class="c-white">→ NRFB</span></p>
+
+                                이후 추가되는 코인은 해당 색깔 업데이트 후 진행
+                            -->
+                        </div><!--//form-tit-->
+                        <nav class="form-box">
+                            <div class="form-group form-num" data-type="amount">
+                                <div class="form-amount">
+                                    <input type="text">
+                                    <span class="amount">NRFB</span>
+                                </div>
+                                <label>Amount</label>
+                                <p class="form-txt c-red">Please send NRFB to the wallet address below.</p>
+                            </div>
+                            <div class="form-group copyItem">
+                                <label>Deposit Wallet Address<span class="copyBtn">Copy</span></label>
+                                <p class="form-wallet copyTxt">0xfU900553C80BBE26636855EE5b017615DDcd3492B</p>
+                            </div>
+                            <div>
+                                <script src='https://www.google.com/recaptcha/api.js'></script>
+                                <div class="g-wrap">
+                                    <div class="g-box">
+                                        <div class="g-recaptcha" style="transform-origin: left top;" data-sitekey="6Lc6nQAVAAAAAE734MfFK-KwAaxR5QDbjoVgcuZa"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="precaute_box">
+                                <h3>Precautions</h3>
+                                <ul>
+                                    <li>You can only make a deposit using the type of deposit you chose.</li>
+                                    <li>If you make a deposit with a token other than the selected type, the deposit will not proceed.</li>
+                                    <li>The depositor himself is responsible for the incorrect deposit.</li>
+                                </ul>
+                            </div>
+                            <div class="btn-half">
+                                <a href="#" class="btn btn-light">Cancel</a>
+                                <button type="button" class="btn confirm-open">Deposit</button>
+                            </div>
+                        </nav><!--//form-box-->
+                    </article>
+                </section>
+            </main>
+            
+            <footer></footer>
+
+            <section class="error-wrap">
+                <article class="error-box">
+                    <p>Error Message!</p>
+                </article>
+            </section><!--//error-wrap-->
+
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please Wait!</h3>
+                    <p>The deposit will proceed with the quantity you entered.<br>Would you like to make a deposit?</p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-done">Done</button>
+                        <span class="confirm-cancel">Cancel</span>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <h3>Please Check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

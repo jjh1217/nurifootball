@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NuriFootball</title>
+
+        <meta name="title" content="NuriFootball">
+        <meta name="description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta name="keywords" content="누리풋볼, NRFB, NuriFootball">
+    
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://nurifootball.io">
+        <meta property="og:title" content="NuriFootball">
+        <meta property="og:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="og:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="og:image" content="./assets/img/common/sns_logo.png">
+    
+        <meta property="twitter:url" content="https://nurifootball.io">
+        <meta property="twitter:title" content="NuriFootball">
+        <meta property="twitter:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="twitter:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="twitter:image" content="./assets/img/common/sns_logo.png">
+        
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link href="./assets/icon/favicon.ico" rel="shortcut icon" type="image/x-icon">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    </head>
+    <body>
+        <section class="loading_box">
+            <div>
+                <span></span>
+                <p>NURI FOOTBALL</p>
+            </div>
+        </section><!--//loading_box-->
+        
+        <form action="" autocomplete="off" class="box-wrap" onkeypress="return enterBrakey(event)">
+            <header></header>
+            
+            <section class="menu-wrap"></section>
+
+            <main class="box-main">
+                <section class="box-tb box-900">
+                    <article class="box-lr">
+                        <div class="form-tit" data-aos="fade-down">
+                            <h2>NURI CARD</h2>
+                            <p>Get a variety of Nuri Football player cards by drawing.</p>
+                        </div><!--//form-tit-->
+
+                        <div class="nft_draw">
+                            <div class="explain">
+                                <h3 data-aos="fade-right" data-aos-once="true">「 Precautions for Drawing 」</h3>
+                                <h4 data-aos="fade-right" data-aos-once="true">The price of the basic card is free and it's not an NFT, but a basic player card.</h4>
+                                <h4 data-aos="fade-right" data-aos-once="true">Random cards are available in <span class="c-main">NRFB</span> and are nft player cards.</h4>
+                                <h4 data-aos="fade-right" data-aos-once="true">The maximum number that can be drawn at one time is 10.</h4>
+                                <p data-aos="fade-up">
+                                    <span>※ What is NURI Card?</span>
+                                    <span class="help">Help</span>
+                                </p>
+                            </div>
+                            <ul class="item">
+                                <li data-aos="fade-right">
+                                    <input type="checkbox" id="basic">
+                                    <label for="basic">
+                                        <img src="./assets/img/nft/off_free.png" alt="basic">
+                                        <h3><p>FREE</p></h3>
+                                    </label>
+                                </li>
+                                <li data-aos="fade-left">
+                                    <input type="checkbox" id="random">
+                                    <label for="random">
+                                        <img src="./assets/img/nft/off_random.png" alt="random">
+                                        <h3><p class="price">2,500 NRFB</p></h3>
+                                    </label>
+                                </li>
+                            </ul>
+                            <h5><span></span></h5>
+                            <div class="buy" data-aos="-up" data-aos-once="true">
+                                <span class="count">
+                                    <button type="button" class="minus"></button>
+                                    <b>1</b>
+                                    <button type="button" class="plus"></button>
+                                </span>
+                                <button type="button" class="btn">DRAW CARD</button>
+                            </div>
+                        </div>
+                    </article><!--//nft_draw-->
+                </section>
+            </main>
+
+            <div class="nft_guide">
+                <section>
+                    <span class="close"></span>
+                    <article>
+                        <div class="card">
+                            <img src="./assets/img/nft/guide_card.png">
+                            <ul>
+                                <li>
+                                    <p>BASIC CARD</p>
+                                    <p class="c-white t-medi">FREE</p>
+                                </li>
+                                <li>
+                                    <p>RANDOM CARD</p>
+                                    <p class="c-main t-medi">2,500 NRFB</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <ul>
+                            <li class="item">
+                                <h3>INFORMATION</h3>
+                                <ul class="info">
+                                    <li class="color">
+                                        <p class="c-main">COLOR</p>
+                                        <p><span class="basic"></span></p>
+                                        <p><span class="normal"></span></p>
+                                        <p><span class="special"></span></p>
+                                        <p><span class="rare"></span></p>
+                                        <p><span class="elite"></span></p>
+                                        <p><span class="wclass"></span></p>
+                                        <p><span class="legend"></span></p>
+                                        <p><span class="goat"></span></p>
+                                    </li>
+                                    <li>
+                                        <p class="c-main">LEVEL</p>
+                                        <p><span class="basic"></span>Basic</p>
+                                        <p><span class="normal"></span>Normal</p>
+                                        <p><span class="special"></span>Special</p>
+                                        <p><span class="rare"></span>Rare</p>
+                                        <p><span class="elite"></span>Elite</p>
+                                        <p><span class="wclass"></span>World Class</p>
+                                        <p><span class="legend"></span>Legend</p>
+                                        <p><span class="goat"></span>Goat</p>
+                                    </li>
+                                    <li>
+                                        <p class="c-main">OVR</p>
+                                        <p><span class="basic"></span>25 ~ 35</p>
+                                        <p><span class="normal"></span>45 ~ 55</p>
+                                        <p><span class="special"></span>56 ~ 65</p>
+                                        <p><span class="rare"></span>66 ~ 75</p>
+                                        <p><span class="elite"></span>76 ~ 85</p>
+                                        <p><span class="wclass"></span>86 ~ 94</p>
+                                        <p><span class="legend"></span>95 ~ 98</p>
+                                        <p><span class="goat"></span>99 ~ 100</p>
+                                    </li>
+                                    <li>
+                                        <p class="c-main">PROBABILITY</p>
+                                        <p><span class="basic"></span>100%</p>
+                                        <p><span class="normal"></span>66.6%</p>
+                                        <p><span class="special"></span>22%</p>
+                                        <p><span class="rare"></span>2.2%</p>
+                                        <p><span class="elite"></span>1.1%</p>
+                                        <p><span class="wclass"></span>0.11%</p>
+                                        <p><span class="legend"></span>0.011%</p>
+                                        <p><span class="goat"></span>0.0011%</p>
+                                    </li>
+                                    <li>
+                                        <span>Basic level are free of charge and are not NFT but regular player cards.</span>
+                                        <span>From the normal level or higher, it is an NFT player card and can be purchased for 2,500 NRFB.</span>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="item">
+                                <h3>POSITION</h3>
+                                <p>
+                                    <span>GK</span>
+                                    <span>LB</span>
+                                    <span>RB</span>
+                                    <span>LC</span>
+                                    <span>RC</span>
+                                    <span>CDM</span>
+                                    <span>CAM</span>
+                                    <span>LW</span>
+                                    <span>RW</span>
+                                    <span>ST</span>
+                                    <span>CF</span>
+                                </p>
+                            </li>
+                            <li class="item">
+                                <h3>TEAM</h3>
+                                <p>
+                                    <span class="c-main">AQUAMARINE MOON</span>
+                                    <span class="c-main">OPAL DESERT</span>
+                                    <span class="c-main">DIMOND MOUNTAIN</span>
+                                    <span class="c-main">GARNET VALLEY</span>
+                                    <span class="c-main">PEARL TORNADO</span>
+                                    <span class="c-main">RUBY THUNDER</span>
+                                    <span class="c-main">SAPPHIRE SUN</span>
+                                    <span class="c-main">EMERALD SNOW</span>
+                                    <span class="c-main">TOPAZ ISLAND</span>
+                                    <span class="c-main">GOLD FOREST</span>
+                                </p>
+                            </li>
+                        </ul>
+                    </article>
+                </section>
+            </div><!--//nft_guide-->
+            
+            <footer>
+                <nav class="footer-inner">
+                    <div class="info">
+                        <a href="./main_ko.html"><img src="./assets/img/common/logo_main.png" alt="logo"></a>
+                        <ul>
+                            <li>Domestic Corporation Nuri Football Co.,Ltd</li>
+                            <li>CEO. Yonggill Lee</li>
+                            <li>Business Registration Number． 137-87-01715</li>
+                            <li>Company Address. B1, 748, Nonhyeon-ro, Gangnam-gu, Seoul</li>
+                            <li>E-mail． cs@nurifootball.io</li>
+                        </ul>
+                    </div><!--//info-->
+                    <div class="customer">
+                        <h2>
+                            <p>Customer Service</p>
+                            <span></span>
+                            <div class="social">
+                                <a href="#" target="_blank" class="twitter"></a>
+                                <a href="#" target="_blank" class="telegram"></a>
+                                <a href="#" target="_blank" class="kakao"></a>
+                                <a href="#" target="_blank" class="instagram"></a>
+                                <a href="#" target="_blank" class="blog"></a>
+                            </div>
+                        </h2>
+                        <ul class="col_3">
+                            <li>
+                                <h3>1 : 1 Inquiry</h3>
+                                <p>If you ask any inquiries,</p>
+                                <p>We will give you a kind feedback</p>
+                                <p><a href="./customer_ask.html">Inquiry</a></p>
+                            </li>
+                            <li>
+                                <h3>Contact Info</h3>
+                                <a href="#" class="scan" target="_blank">
+                                    <img src="./assets/img/common/scan_bsc.png" alt="bsc">
+                                    <span></span>
+                                </a>
+                                <a href="#" class="scan" target="_blank">
+                                    <img src="./assets/img/common/scan_erc.png" alt="erc">
+                                    <span></span>
+                                </a>
+                            </li>
+                            <li>
+                                <h3>White-paper</h3>
+                                <div>
+                                    <a href="#" class="en"></a>
+                                </div>
+                                <a href="#" target="_blank" class="coingecko">
+                                    <img src="./assets/img/common/coingecko.png" alt="coingecko">
+                                </a>
+                            </li>
+                        </ul>
+                    </div><!--//customer-->
+                </nav><!--//footer-inner-->
+                <nav class="footer-end">
+                    <div>
+                        <ul>
+                            <li><a href="./trems_service.html" target="_blank">Terms and Conditions</a></li>
+                            <li><a href="./terms_policy.html" target="_blank">Personal Information Processing Policy</a></li>
+                            <li><a href="./customer_notice.html">Notice</a></li>
+                            <li><a href="./customer_contact.html">Contact</a></li>
+                        </ul>
+                        <p>Copylight &copy; 2021 NURI Football. All rights reserved.</p>
+                    </div>
+                </nav><!--//footer-end-->
+            </footer><!--//footer-->
+
+            <section class="error-wrap">
+                <article class="error-box">
+                    <p>에러 발생시 보여주는 에러 메세지</p>
+                </article>
+            </section><!--//error-wrap-->
+
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please Wait!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                        <span class="confirm-cancel">Cancel</span>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <h3>Please Check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+
+            <section class="pay-modal">
+                <article>
+                    <h2>
+                        <p>결제 금액 ： <b></b> NRFB</p>
+                        <span>※ 원하시는 결제 수단을 선택해 주세요.</span>
+                    </h2>
+                    <ul class="item">
+                        <li class="internal">
+                            <h3>내부 NRFB</h3>
+                            <p>누리풋볼 웹 사이트 계정 내부에 보유하고 있는 NRFB를 통해 결제하는 방식 입니다.</p>
+                            <h4>보유 NRFB ： <span>848,955</span> NRFB</h4>
+                        </li>
+                        <li class="personal">
+                            <h3>개인 지갑</h3>
+                            <p>별도의 개인 지갑에 보유하고 있는 NRFB 통해 결제하는 방식 입니다.</p>
+                        </li>
+                    </ul>
+                </article>
+            </section><!--//pay-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //NFT 가이드 - 열기
+            $(document).on("click", ".nft_draw .help", function(){
+                $(".nft_guide").fadeIn(150);
+            });
+            
+            //NFT 가이드 - 닫기
+            $(document).on("click", ".nft_guide .close", function(){
+                $(".nft_guide").fadeOut(150);
+            });
+
+            //NFT 카드 - 선택
+            $(document).on("click", ".nft_draw input[type='checkbox']", function(){
+                $(".nft_draw input[type='checkbox']").prop("checked", false);
+                $(".nft_draw label").addClass("unChk");
+                $(this).prop("checked", true);
+                if($("#basic").prop("checked")) {
+                    $("#basic").siblings("label").find("img").attr("src", "./assets/img/nft/on_free.png");
+                    $("#random").siblings("label").find("img").attr("src", "./assets/img/nft/off_random.png");
+                } else if($("#random").prop("checked")){
+                    $("#basic").siblings("label").find("img").attr("src", "./assets/img/nft/off_free.png");
+                    $("#random").siblings("label").find("img").attr("src", "./assets/img/nft/on_random.png");
+                }
+                $(this).siblings("label").removeClass("unChk");
+                $(".nft_draw .buy .count button").removeClass("off");
+                $(".nft_draw .buy .count b").text(1);
+            });
+
+            //NFT 카드 - 수량
+            $(document).on("click", ".nft_draw .buy .count button", function(){
+                if(!$(".nft_draw input[type='checkbox']:checked").length > 0) {
+                    var lang_ko = "카드를 먼저 선택해 주세요.";
+                    var lang_en = "Please select a card first.";
+                    confirmLangGate(lang ,lang_ko, lang_en);
+                    confirmOpen();
+                    showGate();
+                } else {
+                    var num = parseInt($(this).siblings("b").text(), 10);
+                    if($(this).hasClass("minus")) { //감소
+                        num--;
+                        $(this).siblings(".plus").removeClass("off");
+                        if (num <= 0) {
+                            $(this).addClass("off");
+                            num = 1;
+                        }
+                    } else if($(this).hasClass("plus")) { //증가
+                        num++;
+                        $(this).siblings(".minus").removeClass("off");
+                        if($("#basic").prop("checked")){
+                            if (num > 4) {
+                                $(this).addClass("off");
+                                num = 5;
+                            }
+                        } else if($("#random").prop("checked")){
+                            if (num > 9) {
+                                $(this).addClass("off");
+                                num = 10;
+                            }
+                        }
+                    }
+                    $(this).siblings("b").text(num);
+                }
+            });
+
+            //NFT 카드 - 구매
+            $(document).on("click", ".nft_draw .buy .btn", function(){
+                if(!$(".nft_draw input[type='checkbox']:checked").length > 0) {
+                    var lang_ko = "뽑으시려는 유형의 카드를 선택해 주세요.";
+                    var lang_en = "Please select the type of card you want to drawing.";
+                    confirmLangGate(lang ,lang_ko, lang_en);
+                    confirmOpen();
+                    showGate();
+                } else {
+                    if($("#basic").prop("checked")){
+                        var lang_ko = "선택하신 카드는 <span class='c-main'>Free</span>이며<br>일반 선수 카드입니다.<br>카드를 뽑으시겠습니까?";
+                        var lang_en = "Card you selected is <span class='c-main'>Free</span> of charge and<br>a basic player card.<br>Would you like to draw a card?";
+                        confirmLangLast(lang ,lang_ko, lang_en);
+                        confirmOpen();
+                        showLast();
+                    } else if($("#random").prop("checked")){
+                        var price = removeComma($(".nft_draw .item .price").text().split(" ")[0]);
+                        var count = $(".nft_draw .count b").text();
+                        $(".pay-modal h2 p b").text(addComma(price * count));
+                        payOpen();
+                    }
+                }
+            });
+            
+            //결제 수단 - 선택
+            $(document).on("click", ".pay-modal .item li", function(){
+                if($(this).hasClass("internal")){
+                    //내부 NRFB
+                    var hold = removeComma($(".pay-modal .item li h4 span").text());
+                    var tot =  removeComma($(".pay-modal h2 p b").text());
+                    if(hold < tot){
+                        if(lang == "ko") {
+                            $(".nft_draw > h5 span").html("※ 보유한 NRFB의 잔액이 부족하여 뽑기가 불가능 합니다. 다시 한번 확인해 주세요.<br><a href='#'>NRFB 입금하기</a>");
+                        } else if(lang == "en") {
+                            $(".nft_draw > h5 span").html("※ The NRFB you have is insufficient to pull out. Please check again.<br><a href='#'>Deposit NRFB</a>");
+                        }
+                        $(".nft_draw > h5").slideDown(150);
+                    } else {
+                        var lang_ko = "선택하신 카드는 NFT 선수 카드이며,<br>결제는 내부 <span class='c-main'>NRFB</span>로 진행됩니다.<br>카드를 뽑으시겠습니까?";
+                        var lang_en = "Card you selected is an NFT player card,<br>Payment will be made by internal <span class='c-main'>NRFB</span>.<br>Would you like to draw a card?";
+                        confirmLangLast(lang ,lang_ko, lang_en);
+                        confirmOpen();
+                        showLast();
+                    }
+                } else if($(this).hasClass("personal")){
+                    //개인 지갑
+                    if(!$("header .wallet").hasClass("on")) {
+                        if(lang == "ko") {
+                            $(".nft_draw > h5 span").html("※ 상단의 지갑 아이콘을 통해 개인 지갑을 연결하신 후 다시 뽑기를 진행해 주세요.");
+                        } else if(lang == "en") {
+                            $(".nft_draw > h5 span").html("※ Please connect your personal wallet through the wallet icon at the top and proceed with the lottery again.");
+                        }
+                        $(".nft_draw > h5").slideDown(150);
+                    }
+                }
+            });
+
+            //뽑기 후 로딩 - 보여주기 (동적 추가)
+            $(document).on("click", ".last .confirm-done", function(){
+                var entLoad;
+                if($("#basic").prop("checked")){
+                    entLoad = `<section class="card_load">
+                                    <article>
+                                        <h3>NURI FOOTBALL<br>PAYER CARD</h3>
+                                        <p>You can see variety of player cards unique<br>to NuriFootball.</p>
+                                        <img src="./assets/img/nft/loading_free.gif" alt="loading">
+                                        <span></span>
+                                    </article>
+                                </section>`;
+                } else if($("#random").prop("checked")){
+                    entLoad = `<section class="card_load">
+                                    <article>
+                                        <h3>NURI FOOTBALL<br>NFT CARD</h3>
+                                        <p>You can see variety of NFT cards unique<br>to NuriFootball.</p>
+                                        <img src="./assets/img/nft/loading_random.gif" alt="loading">
+                                        <span></span>
+                                    </article>
+                                </section>`;
+                }
+                $(".nft_guide").after(entLoad);
+                setTimeout(function() {
+                    $(location).attr("href","./nft_draw_result.html");
+                }, 3000);
+            });
+        });
+    </script>
+</html>

@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NuriFootball</title>
+
+        <meta name="title" content="NuriFootball">
+        <meta name="description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta name="keywords" content="누리풋볼, NRFB, NuriFootball">
+    
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://nurifootball.io">
+        <meta property="og:title" content="NuriFootball">
+        <meta property="og:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="og:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="og:image" content="./assets/img/common/sns_logo.png">
+    
+        <meta property="twitter:url" content="https://nurifootball.io">
+        <meta property="twitter:title" content="NuriFootball">
+        <meta property="twitter:description" content="누리풋볼(Nuri Football) 프로젝트는 축구관련 블록체인 플랫폼 서비스">
+        <meta property="twitter:keywords" content="누리풋볼, NRFB, NuriFootball">
+        <meta property="twitter:image" content="./assets/img/common/sns_logo.png">
+        
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link href="./assets/icon/favicon.ico" rel="shortcut icon" type="image/x-icon">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    </head>
+    <body>
+        <form action="" autocomplete="off" class="box-wrap" onkeypress="return enterBrakey(event)">
+            <header></header>
+            
+            <section class="menu-wrap"></section>
+
+            <main class="box-main">
+                <div class="ent_fm">
+                    <section class="form-tit">
+                        <h2>MY FORMATION</h2>
+                        <p>Set the formation with the player card you have.</p>
+                    </section><!--//form-tit-->
+
+                    <section class="ent_fmBox">
+                        <article class="ent_fmItem">
+                            <ul class="set">
+                                <li class="formation">
+                                    <p class="drop">3 - 4 - 3</p>
+                                    <div class="drop-down big">
+                                        <a href="#">3 - 4 - 3</a>
+                                        <a href="#">3 - 5 - 2</a>
+                                        <a href="#">4 - 3 - 3</a>
+                                        <a href="#">4 - 4 - 2</a>
+                                        <a href="#">4 - 5 - 1</a>
+                                        <a href="#">4 - 2 - 2 - 2</a>
+                                        <a href="#">4 - 2 - 3 - 1</a>
+                                        <a href="#">4 - 3 - 2 - 1</a>
+                                        <a href="#">4 - 4 - 1 - 1</a>
+                                        <a href="#">4 - 1 - 2 - 1 - 2</a>
+                                        <a href="#">5 - 3 - 2</a>
+                                        <a href="#">5 - 4 - 1</a>
+                                    </div>
+                                </li>
+                                <li class="etc">
+                                    <div class="help">
+                                        <span class="drop"></span>
+                                        <div class="drop-down">
+                                            <p class="t-medi">「 How to set the Formation 」</p>
+                                            <p>
+                                                1. Register & Replace Players<br>
+                                                Please select a player from the formation and select 
+                                                the player you want to register & replace from the players list.
+                                            </p>
+                                            <p>
+                                                2. Player Detail<br>
+                                                Can see the player's details through the button at the top right of the players card.
+                                            </p>
+                                            <p>
+                                                3. Empty Position<br>
+                                                After selecting a location, you can empty the selected location 
+                                                through the bottom right button of the selected card.
+                                            </p>
+                                            <p>
+                                                4. Save the Formation<br>
+                                                When a player is registered & replaced, the save button is activated. 
+                                                can save the formation through the activated button.
+                                            </p>
+                                            <p class="t-bold c-red">
+                                                ※ If you don't save the formation after replacing the player, 
+                                                the replacement won't proceed, so please be careful.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="reset"></div>
+                                </li>
+                            </ul>
+
+                            <div class="ground">
+                                <ul class="g_save">
+                                    <li class="player" data-zone="AFK" style="left: 20%; bottom: 65%;">
+                                        <small>73</small>
+                                        <span><img src="./assets/img/nft/card1.png" alt="card"></span>
+                                        <h3>Haszierh</h3>
+                                        <p>LW</p>
+                                        <input type="hidden" name="" value="c_01">
+                                    </li>
+                                    <li class="player" data-zone="AFK" style="left: 50%; bottom: 75%;">
+                                        <small>85</small>
+                                        <span><img src="./assets/img/nft/card2.png" alt="card"></span>
+                                        <h3>Zavien</h3>
+                                        <p>ST</p>
+                                        <input type="hidden" name="" value="c_02">
+                                    </li>
+                                    <li class="player" data-zone="AFK" style="left: 80%; bottom: 65%;">
+                                        <small class="miss">52</small>
+                                        <span><img src="./assets/img/nft/card3.png" alt="card"></span>
+                                        <h3>Kyreth</h3>
+                                        <p>RW</p>
+                                        <input type="hidden" name="" value="c_03">
+                                    </li>
+                                    <li class="player" data-zone="MID" style="left: 15%; bottom: 45%;">
+                                        <small class="miss">48</small>
+                                        <span><img src="./assets/img/nft/card4.png" alt="card"></span>
+                                        <h3>Jhaelen</h3>
+                                        <p>LM</p>
+                                        <input type="hidden" name="" value="c_04">
+                                    </li>
+                                    <li class="player" data-zone="MID" style="left: 35%; bottom: 35%;">
+                                        <small>77</small>
+                                        <span><img src="./assets/img/nft/card5.png" alt="card"></span>
+                                        <h3>Vareith</h3>
+                                        <p>CM</p>
+                                        <input type="hidden" name="" value="c_05">
+                                    </li>
+                                    <li class="player" data-zone="MID" style="left: 65%; bottom: 35%;">
+                                        <small>83</small>
+                                        <span><img src="./assets/img/nft/card6.png" alt="card"></span>
+                                        <h3>Xyric</h3>
+                                        <p>CM</p>
+                                        <input type="hidden" name="" value="c_06">
+                                    </li>
+                                    <li class="player" data-zone="MID" style="left: 85%; bottom: 45%;">
+                                        <small>68</small>
+                                        <span><img src="./assets/img/nft/card7.png" alt="card"></span>
+                                        <h3>Laziel</h3>
+                                        <p>RM</p>
+                                        <input type="hidden" name="" value="c_07">
+                                    </li>
+                                    <li class="player" data-zone="DEF" style="left: 15%; bottom: 12%;">
+                                        <small>71</small>
+                                        <span><img src="./assets/img/nft/card8.png" alt="card"></span>
+                                        <h3>Thyren</h3>
+                                        <p>CB</p>
+                                        <input type="hidden" name="" value="c_08">
+                                    </li>
+                                    <li class="player" data-zone="DEF" style="left: 50%; bottom: 20%;">
+                                        <small class="miss">32</small>
+                                        <span><img src="./assets/img/nft/card1.png" alt="card"></span>
+                                        <h3>Azrian</h3>
+                                        <p>CB</p>
+                                        <input type="hidden" name="" value="c_09">
+                                    </li>
+                                    <li class="player" data-zone="DEF" style="left: 85%; bottom: 12%;">
+                                        <small>60</small>
+                                        <span><img src="./assets/img/nft/card2.png" alt="card"></span>
+                                        <h3>Caelith</h3>
+                                        <p>CB</p>
+                                        <input type="hidden" name="" value="c_10">
+                                    </li>
+                                    <li class="player" data-zone="GK" style="left: 50%; bottom: 3%;">
+                                        <small>88</small>
+                                        <span><img src="./assets/img/nft/card3.png" alt="card"></span>
+                                        <h3>Rhazier</h3>
+                                        <p>GK</p>
+                                        <input type="hidden" name="" value="c_11">
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="save">
+                                <p>※ Please be careful that the setting will not proceed unless you save it when setting up the formation.</p>
+                                <span class="btn off">Save Formation</span>
+                            </div>
+                        </article><!--//ent_fmItem-->
+
+                        <article class="ent_fmCard">
+                            <ul class="board_filter">
+                                <li class="major">
+                                    <div class="item">
+                                        <span class="drop">Level</span>
+                                        <div class="drop-down medi">
+                                            <a href="#" class="active">All</a>
+                                            <a href="#">Basic</a>
+                                            <a href="#">Normal</a>
+                                            <a href="#">Nuri</a>
+                                            <a href="#">Special</a>
+                                            <a href="#">Rare</a>
+                                            <a href="#">Elite</a>
+                                            <a href="#">World Class</a>
+                                            <a href="#">Legend</a>
+                                            <a href="#">Goat</a>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+                                        <span class="drop">Position</span>
+                                        <div class="drop-down small">
+                                            <a href="#" class="active">All</a>
+                                            <a href="#">FW</a>
+                                            <a href="#">LW</a>
+                                            <a href="#">RW</a>
+                                            <a href="#">GK</a>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="etc">
+                                    <span class="drop"></span>
+                                    <div class="drop-down">
+                                        <a href="#" class="active">All</a>
+                                        <a href="#">Starter</a>
+                                        <a href="#">Candidate</a>
+                                    </div> 
+                                </li>
+                            </ul><!--//board_filter-->
+
+                            <ul class="item_box">
+                                <li class="buy">
+                                    <a href="./nft_draw.html"><p>DRAW<br>CARD</p></a>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card1.png" alt="card" class="c_01" data-name="Haszierh" data-ovr="73" data-pos="LW" data-zone="AFK">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>LW</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card2.png" alt="card" class="c_02" data-name="Zavien" data-ovr="85" data-pos="ST" data-zone="AFK">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>ST</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card3.png" alt="card" class="c_03" data-name="Kyreth" data-ovr="52" data-pos="RW" data-zone="AFK">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>RW</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card4.png" alt="card" class="c_04" data-name="Jhaelen" data-ovr="48" data-pos="LM" data-zone="MID">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>LM</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card5.png" alt="card" class="c_05" data-name="Vareith" data-ovr="77" data-pos="CM" data-zone="MID">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>CM</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card6.png" alt="card" class="c_06" data-name="Xyric" data-ovr="83" data-pos="CM" data-zone="MID">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>CM</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card7.png" alt="card" class="c_07" data-name="Laziel" data-ovr="68" data-pos="RM" data-zone="MID">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>RM</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card8.png" alt="card" class="c_08" data-name="Thyren" data-ovr="71" data-pos="CB" data-zone="DEF">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>CB</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card1.png" alt="card" class="c_09" data-name="Azrian" data-ovr="32" data-pos="CB" data-zone="DEF">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>CB</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card2.png" alt="card" class="c_10" data-name="Caelith" data-ovr="60" data-pos="CB" data-zone="DEF">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>CB</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                                <li class="item">
+                                    <img src="./assets/img/nft/card3.png" alt="card" class="c_11" data-name="Rhazier" data-ovr="88" data-pos="GK" data-zone="GK">
+                                    <span class="more"></span>
+                                    <div class="std">
+                                        <p>
+                                            <span>Selected</span>
+                                            <span>GK</span>
+                                        </p>
+                                        <span class="del"></span>
+                                    </div>
+                                </li>
+                            </ul>
+
+                            <div class="page-box">
+                                <ol>
+                                    <li><a href="#" class="icon first"></a></li>
+                                    <li><a href="#" class="icon prev"></a></li>
+                                    <li><a href="#" class="active">1</a></li>
+                                    <li><a href="#">2</a></li>
+                                    <li><a href="#">3</a></li>
+                                    <li><a href="#" class="icon next"></a></li>
+                                    <li><a href="#" class="icon last"></a></li>
+                                </ol>
+                            </div>
+                        </article><!--//ent_fmCard-->
+                    </section>
+                </div>
+            </main>
+
+            <section class="card_detail">
+                <article>
+                    <ul class="profile">
+                        <li class="face">
+                            <img src="./assets/img/nft/card1.png" alt="card">
+                        </li>
+                        <li class="info">
+                            <h3>Shaffer Blaine</h3>
+                            <img src="./assets/img/team/diamonds_mountains.png" alt="team">
+                            <p>Lv. <span>World Class</span></p>
+                            <p>Pos. <span>CM</span></p>
+                        </li>
+                    </ul>
+                    <ul class="btw-list">
+                        <li>
+                            <p>OVR</p>
+                            <p>78</p>
+                        </li>
+                        <li>
+                            <p>PAC</p>
+                            <p>42</p>
+                        </li>
+                        <li>
+                            <p>SHO</p>
+                            <p>58</p>
+                        </li>
+                        <li>
+                            <p>PAS</p>
+                            <p>87</p>
+                        </li>
+                        <li>
+                            <p>DRI</p>
+                            <p>93</p>
+                        </li>
+                        <li>
+                            <p>DEF</p>
+                            <p>30</p>
+                        </li>
+                        <li>
+                            <p>PHY</p>
+                            <p>67</p>
+                        </li>
+                    </ul>
+                    <div class="skill">
+                        <ul class="btw-list">
+                            <li>
+                                <p>Applied POS</p>
+                                <p class="applied_pos"></p>
+                            </li>
+                            <li>
+                                <p>Applied OVR</p>
+                                <p class="applied_ovr"></p>
+                            </li>
+                        </ul>
+                        <p></p>
+                    </div>
+                    <span class="btn btn-light">Done</span>
+                </article>
+            </section><!--//card_detail-->
+
+            <footer></footer>
+
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <h3>Please Wait!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <!-- 포메이션 저장 -->
+                        <button type="button" class="confirm-done fm_save">Done</button>
+
+                        <!-- 포메이션 리셋 -->
+                        <span class="confirm-done fm_reset">Done</span>
+
+                        <span class="confirm-cancel">Cancel</span>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <h3>Please Check!</h3>
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //포메이션 - 리셋 모달 열기
+            $(document).on("click", ".ent_fmItem .set .reset", function(){
+                $(".player").removeClass("on");
+                confirmOpen();
+                var lang_ko = "해당 포메이션이 초기화 됩니다.<br>포메이션을 초기화 하시겠습니까?";
+                var lang_en = "Formation will be initialized.<br>Do you want to initialize the formation?";
+                confirmLangLast(lang ,lang_ko, lang_en);
+                $(".last .confirm-done").hide();
+                $(".fm_reset").show();
+                showLast();
+            });
+
+            //포메이션 - 리셋 진행
+            $(document).on("click", ".last .fm_reset", function(){
+                $(".player").addClass("np");
+                $(".player").find("span").find("img").attr("src", "./assets/img/nft/none.png");
+                $(".item_box .item .std").addClass("hide");
+                $(".item_box .item .std .del").hide();
+            });
+
+            //포지션 - 선택
+            $(document).on("click", ".ent_fmItem .player", function(){
+                var p_id = $(this).find("input").val();
+                $(".std").find(".del").hide();
+                if($(this).hasClass("on")) {
+                    $(this).removeClass("on"); 
+                } else {
+                    $(".player").removeClass("on");
+                    $(this).addClass("on");
+
+                    if(p_id != "") {
+                        $("."+p_id).siblings(".std").find(".del").show();
+                    }
+                }
+            });
+
+            //선수 - 선택
+            $(document).on("click", ".ent_fmCard .item_box .item", function(e){
+                if($(".player").hasClass("on")) {
+                    //포지션 - 지정 유
+                    var c_img = $(this).find("img").attr("src");
+                    var c_class = $(this).find("img").attr("class");
+                    var c_name = $(this).find("img").attr("data-name");
+                    var c_ovr = $(this).find("img").attr("data-ovr");
+                    var c_pos = $(this).find("img").attr("data-pos");
+                    var c_zone = $(this).find("img").attr("data-zone");
+
+                    var p_pos = $(".player.on > p").text();
+                    var p_val = $(".player.on").find("input").val();
+
+                    $(this).find(".std > p span").eq(1).text(p_pos);
+
+                    if($(e.target).prop("tagName") == "IMG") {
+                        //선택이 안되어 있는 선수 클릭 시
+                        if(p_val != ""){
+                            $("."+p_val).siblings(".std").addClass("hide");
+                        }
+
+                        //zone & pos 모두 동일
+                        $(".player.on").removeClass("np");
+                        $(".player.on").find("input").val(c_class);
+                        $(".player.on").find("span").find("img").attr("src", c_img);
+                        $(".player.on").find("small").removeClass();
+                        $(".player.on").find("small").text(c_ovr);
+                        $(".player.on").find("h3").text(c_name);
+                        
+                        if(c_pos != $(".player.on").find("p").text()) {
+                            var set_ovr = parseInt(c_ovr);
+                            if(c_zone == $(".player.on").attr("data-zone")) {
+                                //zone만 동일
+                                $(".player.on").find("small").addClass("simi");
+                                set_ovr = set_ovr - (set_ovr/10);
+                            } else {
+                                //zone & pos 모두 비동일
+                                $(".player.on").find("small").addClass("miss");
+                                set_ovr = set_ovr - (set_ovr/3);
+                            }
+                            $(".player.on").find("small").text(parseInt(set_ovr));
+                        }
+
+                        $(this).find(".std").removeClass("hide");
+                        $(this).find(".std").find(".del").show();
+                    } else {
+                        if($(e.target).hasClass("more")) {
+                            //선수 상세 정보 - 열기
+                            if(!$(this).find(".more").siblings(".std").hasClass("hide")) {
+                                $(".card_detail .skill").show();
+                            } else {
+                                $(".card_detail .skill").hide();
+                            }
+                            $(".card_detail").fadeIn(170);
+                        } else {
+                            //이미 선택된 선수 클릭 시
+                            if(p_val == c_class) {
+                                $(".player.on").find("input").closest(".player").addClass("np");
+                                $(".player.on").find("input").closest(".player").find("span").find("img").attr("src", "./assets/img/nft/none.png");
+                                $(".player.on").find("input").val("");
+                                $(this).find(".std").addClass("hide");
+                            } else {
+                                $(".player").each(function() {
+                                    var p_item = $(this).find("input").val();
+                                    if(p_item == c_class){
+                                        $(this).find("input").closest(".player").addClass("np");
+                                        $(this).find("input").closest(".player").find("span").find("img").attr("src", "./assets/img/nft/none.png");
+                                        $(this).find("input").val("");
+                                    }
+                                });
+                                
+                                if(p_val != ""){
+                                    $("."+p_val).siblings(".std").addClass("hide");
+                                }
+                                $(".player.on").removeClass("np");
+                                $(".player.on").find("input").val(c_class);
+                                $(".player.on").find("span").find("img").attr("src", c_img);
+                                $(".player.on").find("small").removeClass();
+                                $(".player.on").find("small").text(c_ovr);
+                                $(".player.on").find("h3").text(c_name);
+    
+                                if(c_pos != $(".player.on").find("p").text()) {
+                                    var set_ovr = parseInt(c_ovr);
+                                    if(c_zone == $(".player.on").attr("data-zone")) {
+                                        //zone만 동일
+                                        $(".player.on").find("small").addClass("simi");
+                                        set_ovr = set_ovr - (set_ovr/10);
+                                    } else {
+                                        //zone & pos 모두 비동일
+                                        $(".player.on").find("small").addClass("miss");
+                                        set_ovr = set_ovr - (set_ovr/3);
+                                    }
+                                    $(".player.on").find("small").text(parseInt(set_ovr));
+                                }
+    
+                                $(this).find(".std").removeClass("hide");
+                                $(this).find(".std").find(".del").show();
+                            }
+                        }
+                    }
+
+                    if(c_pos == p_pos && c_zone == $(".player.on").attr("data-zone")){
+                        //zone & pos 모두 동일
+                        $(".card_detail .skill").removeClass("low big");
+                        $(".card_detail .skill").addClass("best");
+                        $(".card_detail .skill > p").html("It's the best position. OVR is best applied.");
+                        $(".applied_pos").text(c_pos);
+                        $(".applied_ovr").text(c_ovr);
+                    } else if(c_zone == $(".player.on").attr("data-zone")) {
+                        //zone만 동일
+                        $(".card_detail .skill").removeClass("best big");
+                        $(".card_detail .skill").addClass("low");
+                        $(".card_detail .skill > p").html("This is not the best position. OVR is applied slightly lower.");
+                        $(".applied_pos").text(c_pos);
+                        $(".applied_ovr").text(parseInt(parseInt(c_ovr) - (parseInt(c_ovr)/10)));
+                    } else {
+                        //zone & pos 모두 비동일
+                        $(".card_detail .skill").removeClass("best low");
+                        $(".card_detail .skill").addClass("big");
+                        $(".card_detail .skill > p").html("This is not the best position. OVR is applied significant reduction.");
+                        $(".applied_pos").text(c_pos);
+                        $(".applied_ovr").text(parseInt(parseInt(c_ovr) - (parseInt(c_ovr)/3)));
+                    }
+
+                    $(".ground > ul").removeClass("g_save");
+
+                    //모든 포지션 설정 시 - 저장 버튼 활성화
+                    if($(".player.np").length == 0){
+                        $(".ent_fmItem .save .btn").removeClass("off");
+                    } else {
+                        $(".ent_fmItem .save .btn").addClass("off");
+                    }
+
+                } else {
+                    if($(e.target).hasClass("more")) {
+                        //선수 상세 정보 - 열기
+                        if(!$(this).find(".more").siblings(".std").hasClass("hide")) {
+                            $(".card_detail .skill").show();
+                        } else {
+                            $(".card_detail .skill").hide();
+                        }
+                        $(".card_detail").fadeIn(170);
+                    } else {
+                        //포지션 - 지정 무
+                        var lang_ko = "포메이션에서 설정하려는<br>포지션을 선택해 주세요.";
+                        var lang_en = "Select the position you want to<br>set in the formation.";
+                        confirmLangGate(lang ,lang_ko, lang_en);
+                        confirmOpen();
+                        showGate();
+                    }
+                }
+            });
+
+            //선수 상세 정보 - 닫기
+            $(document).on("click", ".card_detail .btn", function(){
+                $(".card_detail").fadeOut(170);
+            });
+
+            //포메이션 - 저장
+            $(document).on("click", ".ent_fmItem .save .btn", function(){
+                confirmOpen();
+                $(".player").removeClass("on");
+                if(!$(this).hasClass("off")){
+                    //활성
+                    var lang_ko = "각 포지션에 설정하신 선수로<br>포메이션이 저장됩니다.<br>포메이션을 저장 하시겠습니까?";
+                    var lang_en = "The formation is saved as a player set for each position.<br>Do you want to save the formation?";
+                    confirmLangLast(lang ,lang_ko, lang_en);
+                    $(".last .confirm-done").hide();
+                    $(".fm_save").show();
+                    confirmOpen();
+                    showLast();
+                } else {
+                    //비활성
+                    if($(".ground > ul").hasClass("g_save")){
+                        var lang_ko = "변경된 포지션이 없습니다.";
+                        var lang_en = "There is no changed position.";
+                        confirmLangGate(lang ,lang_ko, lang_en);
+                        showGate();
+                    } else {
+                        var lang_ko = "모든 포지션을 설정해야<br>포메이션 저장이 가능합니다.<br>포지션을 설정해 주세요.";
+                        var lang_en = "All positions must be set to<br>save the formation.<br>Please set the position.";
+                        confirmLangGate(lang ,lang_ko, lang_en);
+                        showGate();
+                    }
+                }
+            });
+        });
+    </script>
+</html>
